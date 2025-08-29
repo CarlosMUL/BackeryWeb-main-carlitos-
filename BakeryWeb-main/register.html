@@ -115,7 +115,7 @@
                             </g>
                         </svg>
                         <!--Regex para validar que la contraseña esta bien escrita (Hecho automaticamente por DaisyUI)-->
-                        <input id ="contraseña" type="password" required placeholder="Contraseña" minlength="6"
+                        <input id ="contrasena" type="password" required placeholder="Contraseña" minlength="6"
                             pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}"
                             title="Debe contener mas de 6 carácteres, including number, lowercase letter, uppercase letter" />
                     </label>
@@ -151,10 +151,11 @@
 
                 </div>
                 <!-- Botón de registro -->
-                <button class="btn btn-neutral-content btn-outline" id="botonregistrarse">Registrarse</button>
+                <button id="btnRegister" class="btn btn-neutral-content btn-outline">Registrarse</button>
             </div>
         </div>
     </div>
+    <script src="js/utils/register.js"></script>
 
     <!-- Footer -->
     <footer class="footer sm:footer-horizontal footer-center bg-primary text-base-content p-4">
