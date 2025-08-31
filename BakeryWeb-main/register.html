@@ -10,7 +10,7 @@
 
     <link rel="stylesheet" href="css/style.css">
 
-    
+
 </head>
 
 <!--Esto hace que no se deba subir o bajar con la ruedita-->
@@ -28,7 +28,8 @@
                             d="M4 6h16M4 12h8m-8 6h16" />
                     </svg>
                 </div>
-                <ul tabindex="0" class="menu menu-sm dropdown-content dropdown-color rounded-box z-1 mt-3 w-52 p-2 shadow">
+                <ul tabindex="0"
+                    class="menu menu-sm dropdown-content dropdown-color rounded-box z-1 mt-3 w-52 p-2 shadow">
                     <li><a href="index.html">Inicio</a></li>
                     <li><a>Catálogo</a></li>
                     <li><a>Contáctanos</a></li>
@@ -69,12 +70,11 @@
 
                     <!--Nombre de usuario-->
                     <div>
-
-
                         <h1 class="text-1xl font-bold">Nombre de usuario</h1>
                         <label class="input validator input-color">
-                            <input id ="usuario" type="text" required placeholder="Nombre de usuario" pattern="[A-Za-z][A-Za-z0-9\-]*"
-                                minlength="3" maxlength="30" title="Solo letras, números o guión" />
+                            <input id="usuario" type="text" required placeholder="Nombre de usuario"
+                                pattern="[A-Za-z][A-Za-z0-9\-]*" minlength="3" maxlength="30"
+                                title="Solo letras, números o guión" />
                         </label>
                         <p class="validator-hint hidden">
                             Must be 3 to 30 characters
@@ -95,7 +95,7 @@
                                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                                 </g>
                             </svg>
-                            <input id ="correo" type="email" placeholder="mail@site.com" required />
+                            <input id="correo" type="email" placeholder="mail@site.com" required />
                         </label>
                         <div class="validator-hint hidden">Introduzca correo válido</div>
                         <!--Separador de lo que sigue-->
@@ -115,7 +115,7 @@
                             </g>
                         </svg>
                         <!--Regex para validar que la contraseña esta bien escrita (Hecho automaticamente por DaisyUI)-->
-                        <input id ="contrasena" type="password" required placeholder="Contraseña" minlength="6"
+                        <input id="contrasena" type="password" required placeholder="Contraseña" minlength="6"
                             pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}"
                             title="Debe contener mas de 6 carácteres, including number, lowercase letter, uppercase letter" />
                     </label>
@@ -139,8 +139,8 @@
                                 <circle cx="16.5" cy="7.5" r=".5" fill="currentColor"></circle>
                             </g>
                         </svg>
-                        <input id ="confirmarcontraseña" type="password" required placeholder="Confirmar contraseña" id="confirm-password"
-                            minlength="6" />
+                        <input id="confirmarcontraseña" type="password" required placeholder="Confirmar contraseña"
+                            id="confirm-password" minlength="6" />
                     </label>
                     <div class="validator-hint hidden" id="confirm-password-hint">
                         Las contraseñas no coinciden.
